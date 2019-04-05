@@ -69,5 +69,5 @@ Simply  semantic web is an extension of the world wide web where it follows the 
 
 My ultimate goal is to develop an ontology (develop a practical knowledge modeling) by myself and supporting people who are taking their initial steps towards learning ontology and practical knowledge modeling.Please note that all the merits for the contents in this page goes to above mention websites and authors who has share those things in WWW openly.
 
-My next step  towards the OWL object Property Characterization 🆕 
+My next step  towards the [https://github.com/Nadeesha9090/Practice---Ontology/wiki/OWL-Object-Property-Characterization](Owl Object Property Characterization) 🆕 
  
