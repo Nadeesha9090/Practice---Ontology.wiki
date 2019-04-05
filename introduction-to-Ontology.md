@@ -1,9 +1,11 @@
+# Getting Started with Ontology 
 I have created this repository to learn and practice ontology for myself.When I heard the term "Ontology" for the first time it was quite strange word for me. Initially I thought it was  kind of a **Philosophical** term.Usually when I find something new to learn I feel like a surveyor until I have a clear clarity on what I need to learn.It is only three moths period where I have start my journey with the term "Ontology";  as a 1990's kid I type "**What is Ontology ?**" query in google search engine 😆 .Let's see what I have found there.
 
-### What is an Ontology 
+## What is an Ontology 
 [Wikipedia](https://en.wikipedia.org/wiki/Ontology_(information_science)) says : 
 "In computer science and information science, an ontology encompasses a representation, formal naming, and definition of the categories, properties, and relations between the concepts, data, and entities that substantiate one, many, or all domains". 
 
+## What is the difference between Object Oriented Modeling and Ontology 
 I am an OOP guy, simply an Object Oriented Programming enthusiast; if you are a person who has done a computer science degree definitely you may feel the same way.So when I read through above quote I feel that can I relate this into Object Oriented Programming or is it a mix of OOP and Database .I quickly surf "**Can I relate ontology into Object Oriented Programming ?**".Once I do that I have found a nice article [Ontology Development 101: A Guide to Creating Your First Ontology](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html)
 
 _"Some ontology-design ideas in this guide originated from the literature on object-oriented design (Rumbaugh et al. 1991; Booch et al. 1997). However, ontology development is different from designing classes and relations in object-oriented programming. Object-oriented programming centers primarily around methods on classes—a programmer makes design decisions based on the **operational properties of a class**, whereas an ontology designer makes these decisions based on the **structural properties of a class**. As a result, a class structure and relations among classes in an ontology are different from the structure for a similar domain in an object-oriented program."_
@@ -22,6 +24,7 @@ In the conclusion part of the above research paper it says "Ontology is differen
 
 Don't stuck on only this paragraph it will be better if you can quickly jump into the research paper and go through the entire conclusion.It's really worth of reading it 🔆 .
 
+### Where We Use Ontology 
 Our prime objective is to get a clear understanding on Ontology in terms of information science.Let's go back to the [Ontology Development 101: A Guide to Creating Your First Ontology] Here they try to explain some reasons where people need to implement ontologies (https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html) it says :
  
 Ontologies were first defined as “explicit formal specifications of the terms in the domain and relations among them” (Gruber 1993) and, more specifically, “a formal, explicit specification of a shared conceptualization” (Studer et al. 1998) and are used in a number of applications, including the following, as specified by Noy and McGuinness (Noy and McGuinness 2001):
@@ -43,6 +46,11 @@ We can describe a task of configuring a product from its components according to
 
 (Ontology Development 101: A Guide to Creating Your First Ontology Natalya F. Noy and Deborah L. McGuinness Stanford University, Stanford, CA, 94305 noy@smi.stanford.edu and dlm@ksl.stanford.edu)
 https://medium.com/sciforce/ontologies-and-semantic-annotation-part-1-what-is-an-ontology-1de10caf2c77
+
+Did you recognized the term "**domain knowledge**" is repeating everywhere.Domain knowledge is a specialize knowledge in a specific field. If you have a domain knowledge in particular field people start to say you are an **EXPERT** 🥇 in that field.
+## Getting to Know Semantic Web 🤝 
+
+If you need to succeed with Ontology you must know **Semantic Web ** .Another new term 🍨 .This is the right time to surf what is the term "Semantic Web"means.
 
 What is the difference between ordinary web and semantic web? 
 The term “Semantic Web” says more about how the technology works than what it is. The goal is a data Web, a Web where not only documents but also individual data elements are linked. That’s why the effort to encourage adoption of Semantic Web techniques is called the Linked Data Initiative. (See http://linkeddata.org/ for more information.)
