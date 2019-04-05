@@ -37,3 +37,5 @@ This property implies the relationship to itself.Here **45 marks** equals to **C
 ## Irreflexive Properties
 Even though Insert Card precedes to withdraw money;  **never insert cart precedes to insert card itself**.
 ![Irreflexive Properties](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/07%20-%20Irreflexive%20Poperties%20-%20M.PNG)
+
+I have created these examples by using my self study knowledge outcome and if you have any doubt regarding above given examples highly recommend to read A Practical Guide to Building OWL Ontologies  using Protege Tools by Matthew Horridge 👋 
