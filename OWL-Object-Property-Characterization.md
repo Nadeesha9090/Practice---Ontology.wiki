@@ -25,3 +25,15 @@ If you have done DBMS you may heard of Transitive Dependencies. Where A relates 
 ## Symmetric Properties
 Here Ann is relates to John through **"hasPartner"** property and this property is true bidirectionally.Similar scenario can be seen with the **"hasSibling"** property too.
 ![Symmetric Properties ](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/04%20-%20Symetric%20Properties%20-%20M.PNG)
+
+## Asymmetric Properties
+If a property is asymmetric we cannot use it in the other way around. For and example if A **"isFatherOF"** B cannot use in the other way around.Simply if A is the father and B is the Son.We cannot say B is the father of A.
+![Asymmetric Properties](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/05%20-%20Asymetric%20Properties%20-%20M.PNG)
+
+## Reflexive Properties
+This property implies the relationship to itself.Here **45 marks** equals to **C grade** and similarly **45 marks equals to 45 marks itself**.
+![Reflexive Properties ](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/06%20-%20Reflexive%20properties%20-%20M'.PNG)
+
+## Irreflexive Properties
+Even though Insert Card precedes to withdraw money;  **never insert cart precedes to insert card itself**.
+![Irreflexive Properties](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/07%20-%20Irreflexive%20Poperties%20-%20M.PNG)
