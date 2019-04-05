@@ -20,27 +20,25 @@ In the conclusion part of the above research paper it says "Ontology is differen
 
 1. _While the ontology technology allows multiple inheritances among classes and also among properties, the object-oriented modeling allows only single inheritances._ "
 
-Don't stuck on only this paragraph it will be better if you can quickly jump into the research paper and go through the entire conclusion.It's really worth of reading it.
+Don't stuck on only this paragraph it will be better if you can quickly jump into the research paper and go through the entire conclusion.It's really worth of reading it 🔆 .
 
-
+Our prime objective is to get a clear understanding on Ontology in terms of information science.Let's go back to the [Ontology Development 101: A Guide to Creating Your First Ontology] Here they try to explain some reasons where people need to implement ontologies (https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html) it says :
+ 
 Ontologies were first defined as “explicit formal specifications of the terms in the domain and relations among them” (Gruber 1993) and, more specifically, “a formal, explicit specification of a shared conceptualization” (Studer et al. 1998) and are used in a number of applications, including the following, as specified by Noy and McGuinness (Noy and McGuinness 2001):
 
-•	To analyze domain knowledge. 
+* **To analyze domain knowledge**. 
 Ontologies are the tools to provide comprehensive description of the domain of interest with respect to the users’ needs
 
-•	To share common understanding of the structure of information among people or software agents.
+* **To share common understanding of the structure of information among people or software agents**.
 It is something that we see when, for example, medical information is published on, several different websites. If these websites share the same underlying ontology of the terms they all use, then computer agents can extract and aggregate information from these different sites and use it to answer user queries or as input data to other applications.
 
-•	To reuse domain knowledge.
+* **To reuse domain knowledge**.
 If we want to build a large ontology, we can integrate several existing ontologies describing portions of the large domain. And on the contrary, we can reuse a general ontology to describe our domain of interest.
 
-•	To make domain assumptions explicit makes it possible to change these assumptions easily if the knowledge about the domain changes.
+* **To make domain assumptions explicit makes it possible to change these assumptions easily if the knowledge about the domain changes**.
 Hard-coding assumptions about the world in a code makes these assumptions not only hard to find and understand but also hard to change, in particular for someone without programming expertise. Besides, explicit specifications of domain knowledge may help learner to get oriented in the domain.
 
-
-
-
-•	To separate domain knowledge from operational knowledge.
+* **To separate domain knowledge from operational knowledge**.
 We can describe a task of configuring a product from its components according to a required specification and implement a program that does this configuration independent of the products and components themselves.
 
 (Ontology Development 101: A Guide to Creating Your First Ontology Natalya F. Noy and Deborah L. McGuinness Stanford University, Stanford, CA, 94305 noy@smi.stanford.edu and dlm@ksl.stanford.edu)
