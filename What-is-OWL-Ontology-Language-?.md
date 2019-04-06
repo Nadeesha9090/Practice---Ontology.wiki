@@ -14,4 +14,4 @@ OWL ontology language is developed by using W3C XML standards for objects which 
 
 
 ![Semantic Web Stack taken from Wikipedia](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/Semantic_web_stack%20-%20Wikipedia.svg.png)
-(image source - wikipedia)
+(image source - [Wikipedia](https://en.wikipedia.org/wiki/Semantic_Web_Stack))
