@@ -8,9 +8,9 @@ OWL ontology language is developed by using W3C XML standards for objects which 
 
 ## XML , RDF and OWL 
 
-> Extensible Markup Language (XML) is used to describe data. The XML standard is a flexible way to create information formats and electronically share structured data via the public Internet, as well as via corporate networks.[Read more](https://searchmicroservices.techtarget.com/definition/XML-Extensible-Markup-Language)
+> **Extensible Markup Language (XML) is used to describe data.** The XML standard is a flexible way to create information formats and electronically share structured data via the public Internet, as well as via corporate networks.[Read more](https://searchmicroservices.techtarget.com/definition/XML-Extensible-Markup-Language)
 
-> The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model. It has come to be used as a general method for conceptual description or modeling of information that is implemented in web resources, using a variety of syntax notations and data serialization formats. It is also used in knowledge management applications.[Read more](https://en.wikipedia.org/wiki/Resource_Description_Framework)
+> **The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model**. It has come to be used as a general method for conceptual description or modeling of information that is implemented in web resources, using a variety of syntax notations and data serialization formats. It is also used in knowledge management applications.[Read more](https://en.wikipedia.org/wiki/Resource_Description_Framework)
 
 
 ![Semantic Web Stack taken from Wikipedia](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/Semantic_web_stack%20-%20Wikipedia.svg.png)
