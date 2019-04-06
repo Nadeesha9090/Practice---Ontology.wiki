@@ -12,6 +12,9 @@ OWL ontology language is developed by using W3C XML standards for objects which 
 
 > **The Resource Description Framework (RDF) is a family of World Wide Web Consortium (W3C) specifications originally designed as a metadata data model**. It has come to be used as a general method for conceptual description or modeling of information that is implemented in web resources, using a variety of syntax notations and data serialization formats. It is also used in knowledge management applications.[Read more](https://en.wikipedia.org/wiki/Resource_Description_Framework)
 
+****The W3C Web Ontology Language (OWL) is a Semantic Web language designed to represent rich and complex knowledge about things, groups of things, and relations between things**. OWL is a computational logic-based language such that knowledge expressed in OWL can be exploited by computer programs, **
+
+## Semantic Web Stack
 
 ![Semantic Web Stack taken from Wikipedia](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/Semantic_web_stack%20-%20Wikipedia.svg.png)
 (image source - [Wikipedia](https://en.wikipedia.org/wiki/Semantic_Web_Stack))
