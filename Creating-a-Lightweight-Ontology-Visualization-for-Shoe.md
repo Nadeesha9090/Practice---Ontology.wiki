@@ -27,7 +27,7 @@ For keeping the simplicity of the ontology we will keep only four sub classes fr
 ![Pen Anatomy](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/My%20Example%2001/Pen%20anatomy.PNG)
 [Image Source](https://www.qualitylogoproducts.com/promo-university/anatomy-of-pens-pencils.htm)
 
-Before preparing the visualization let's try to find answers for few questions using your knowledge of Shoes 
+Before preparing the visualization let's try to find answers for few questions using your knowledge about Shoes 
 
 **What are the major characteristics of a shoe?**
 
