@@ -25,6 +25,7 @@ and many more .........
 For keeping the simplicity of the ontology we will keep only four sub classes from Athletic Shoe ontology.I always encourage you to study about shoes before starting practical modeling of the ontology.Lets think about the Ballpoint ontology.Even though you have used hundred thousands of ballpoints within your life time ; have you ever think about the types, manufacturers, components and features of a ballpoint pen?
 
 ![Pen Anatomy](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/My%20Example%2001/Pen%20anatomy.PNG)
+[Image Source](https://www.qualitylogoproducts.com/promo-university/anatomy-of-pens-pencils.htm)
 
 Before preparing the visualization let's try to find answers for few questions using your knowledge of Shoes 
 
