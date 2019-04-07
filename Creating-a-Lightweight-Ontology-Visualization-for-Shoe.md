@@ -62,4 +62,7 @@ Before preparing the visualization let's try to find answers for few questions u
 * Welt
 
 Now we have all the information we need to prepare the lightweight visualization of the shoe ontology.Let's Rock on the floor 🤣 
+![Shoe Ontology Visualization](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/My%20Example%2001/Shoe%20Ontology.png)
+
+This is what I have got at the end; you may take different approach for visualizing the same ontology lets try to implement this ontology using protege next time.
 
