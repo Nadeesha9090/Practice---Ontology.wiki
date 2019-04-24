@@ -32,7 +32,7 @@ I know, if you are a beginner you may have a  little confusion because you do no
 ## Move into Ours 
 If you are dealing with dbms (Entity Relationship) you may familiar with terms like  **at most one** and **at least one** 
 
-Here** at least one** indicate** 1 or more **; simply we can call it as **“some”**
+Here **at least one** indicate **1 or more**; simply we can call it as **“some”**
  
 Okay, so far, we were just looking at what others say and their examples regarding the existential restriction. Let’s move on to our shoe ontology. Please remember this is the most important part of our discussions Here we are sorting each description and example we have discussed earlier.
 
