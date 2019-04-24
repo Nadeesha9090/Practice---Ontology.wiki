@@ -1,6 +1,7 @@
 # What is Existential Restriction:
 Existential restrictions are the most common type of quantifying restriction find in OWL ontology. That means it’s really important to know it very clearly.As usual let's see what others say about existential restriction before doing something our own.I have one request, if you are board with reading first two sections (highly recommended) quickly jump into the last section where we are discussing our own example.
 
+## What Others Say 
 > An existential restriction describes the class of individuals that have at least one kind of relationship along a specified property to an individual that is a member of a specified class.
 > restriction(hasFatContent someValuesFrom FatContent) 
 
@@ -28,7 +29,7 @@ I know, if you are a beginner you may have a  little confusion because you do no
 1. [Description of hasBase Property](https://github.com/Nadeesha9090/Practice---Ontology/blob/master/GithubWiki/images/05%20-%20Tutorial/03%20-%20Description%20hasBase.PNG)
 
 ***
-
+## Move into Ours 
 If you are dealing with dbms (Entity Relationship) you may familiar with terms like  **at most one** and **at least one** 
 
 Here** at least one** indicate** 1 or more **; simply we can call it as **“some”**
